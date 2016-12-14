@@ -2,7 +2,7 @@ Welcome to the processing-pipeline wiki!
 
 This library allows you to express complex workflows using small steps and even to change the configuration of these workflows at run time.
 
-installation
+Installation
 
     bower install processing-pipeline --save
 
