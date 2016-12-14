@@ -26,3 +26,9 @@ Usage
     
     //Invoke the pipeline
     pipeline.process({apples:123}, "custom-event");
+
+    //The processors and sub processors are executed in sequence, deep trees of processes are possible
+    custom-event
+        foo( {apples:123} )
+        bar( {apples:123} )
+        baz( {apples:123} )
