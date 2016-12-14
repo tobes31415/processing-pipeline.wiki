@@ -8,11 +8,15 @@ Installation
 
 Usage
 
+    //pull in the library
     import * as PipelineFactory from 'processing-pipeline';
     
     ...
     
+    //create the pipeline
     var pipeline = PipelineFactory.create();
+    
+    //define your processors
     pipeline.processors["custom-event"] = ["foo", "bar", "baz"];
     pipeline.processors["foo"] = function( model ) { ... }
     pipeline.processors["bar"] = function( model ) { ... }
@@ -20,4 +24,5 @@ Usage
     
     ...
     
+    //Invoke the pipeline
     pipeline.process({apples:123}, "custom-event");
