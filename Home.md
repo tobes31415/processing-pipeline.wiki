@@ -9,6 +9,9 @@ Installation
 Usage
 
     import * as PipelineFactory from 'processing-pipeline';
+    
+    ...
+    
     var pipeline = PipelineFactory.create();
     pipeline.processors["custom-event"] = ["foo", "bar", "baz"];
     pipeline.processors["foo"] = function( model ) { ... }
