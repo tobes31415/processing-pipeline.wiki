@@ -32,3 +32,16 @@ Usage
         foo( {apples:123} )
         bar( {apples:123} )
         baz( {apples:123} )
+
+Change Detection
+
+    pipeline.processors["onlyWhenNeeded"] = { watches: ['myData'], runs: function(){ console.log ("ran the code"); } }
+
+    pipeline.process({ myData: { valueA : 123, valueB: 456}, "onlyWhenNeeded");
+    //ran the code
+
+    pipeline.process({ myData: { valueA : 123, valueB: 456}, "onlyWhenNeeded");
+    //...
+
+    pipeline.process({ myData: { valueA : 123, valueB: 789}, "onlyWhenNeeded");
+    //ran the code
